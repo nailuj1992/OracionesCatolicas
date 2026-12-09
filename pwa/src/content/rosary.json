@@ -1,0 +1,273 @@
+{
+  "groups": [
+    {
+      "id": "joyful",
+      "titleKey": "title_rosary_joyful",
+      "scheduleKey": "title_rosary_joyful_only_days",
+      "singularKey": "txt_rosary_joyful_mystery_single",
+      "daysOfWeek": [
+        1,
+        6
+      ],
+      "image": {
+        "portrait": "joyful_vert",
+        "landscape": "joyful_horiz"
+      },
+      "mysteries": [
+        {
+          "index": 0,
+          "titleKey": "txt_rosary_joyful_1",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_joyful_1_paragrafh_1",
+            "txt_rosary_joyful_1_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 1,
+          "titleKey": "txt_rosary_joyful_2",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_joyful_2_paragrafh_1",
+            "txt_rosary_joyful_2_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 2,
+          "titleKey": "txt_rosary_joyful_3",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_joyful_3_paragrafh_1",
+            "txt_rosary_joyful_3_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 3,
+          "titleKey": "txt_rosary_joyful_4",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_joyful_4_paragrafh_1",
+            "txt_rosary_joyful_4_paragrafh_2",
+            "txt_rosary_pause",
+            "txt_rosary_joyful_4_paragrafh_3"
+          ]
+        },
+        {
+          "index": 4,
+          "titleKey": "txt_rosary_joyful_5",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_joyful_5_paragrafh_1",
+            "txt_rosary_joyful_5_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sorrowful",
+      "titleKey": "title_rosary_sorrowful",
+      "scheduleKey": "title_rosary_sorrowful_only_days",
+      "singularKey": "txt_rosary_sorrowful_mystery_single",
+      "daysOfWeek": [
+        2,
+        5
+      ],
+      "image": {
+        "portrait": "sorrowful_vert",
+        "landscape": "sorrowful_horiz"
+      },
+      "mysteries": [
+        {
+          "index": 0,
+          "titleKey": "txt_rosary_sorrowful_1",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_sorrowful_1_paragrafh_1",
+            "txt_rosary_sorrowful_1_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 1,
+          "titleKey": "txt_rosary_sorrowful_2",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_sorrowful_2_paragrafh_1",
+            "txt_rosary_sorrowful_2_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 2,
+          "titleKey": "txt_rosary_sorrowful_3",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_sorrowful_3_paragrafh_1",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 3,
+          "titleKey": "txt_rosary_sorrowful_4",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_sorrowful_4_paragrafh_1",
+            "txt_rosary_sorrowful_4_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 4,
+          "titleKey": "txt_rosary_sorrowful_5",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_sorrowful_5_paragrafh_1",
+            "txt_rosary_sorrowful_5_paragrafh_2",
+            "txt_rosary_sorrowful_5_paragrafh_3",
+            "txt_rosary_pause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glorious",
+      "titleKey": "title_rosary_glorious",
+      "scheduleKey": "title_rosary_glorious_only_days",
+      "singularKey": "txt_rosary_glorious_mystery_single",
+      "daysOfWeek": [
+        0,
+        3
+      ],
+      "image": {
+        "portrait": "glorious_vert",
+        "landscape": "glorious_horiz"
+      },
+      "mysteries": [
+        {
+          "index": 0,
+          "titleKey": "txt_rosary_glorious_1",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_glorious_1_paragrafh_1",
+            "txt_rosary_glorious_1_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 1,
+          "titleKey": "txt_rosary_glorious_2",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_glorious_2_paragrafh_1",
+            "txt_rosary_glorious_2_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 2,
+          "titleKey": "txt_rosary_glorious_3",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_glorious_3_paragrafh_1",
+            "txt_rosary_glorious_3_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 3,
+          "titleKey": "txt_rosary_glorious_4",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_glorious_4_paragrafh_1",
+            "txt_rosary_glorious_4_paragrafh_2",
+            "txt_rosary_glorious_4_paragrafh_3",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 4,
+          "titleKey": "txt_rosary_glorious_5",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_glorious_5_paragrafh_1",
+            "txt_rosary_glorious_5_paragrafh_2",
+            "txt_rosary_glorious_5_paragrafh_3",
+            "txt_rosary_pause"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "luminous",
+      "titleKey": "title_rosary_luminous",
+      "scheduleKey": "title_rosary_luminous_only_days",
+      "singularKey": "txt_rosary_luminous_mystery_single",
+      "daysOfWeek": [
+        4
+      ],
+      "image": {
+        "portrait": "luminous_vert",
+        "landscape": "luminous_horiz"
+      },
+      "mysteries": [
+        {
+          "index": 0,
+          "titleKey": "txt_rosary_luminous_1",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_luminous_1_paragrafh_1",
+            "txt_rosary_luminous_1_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 1,
+          "titleKey": "txt_rosary_luminous_2",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_luminous_2_paragrafh_1",
+            "txt_rosary_luminous_2_paragrafh_2",
+            "txt_rosary_luminous_2_paragrafh_3",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 2,
+          "titleKey": "txt_rosary_luminous_3",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_luminous_3_paragrafh_1",
+            "txt_rosary_luminous_3_paragrafh_2",
+            "txt_rosary_luminous_3_paragrafh_3",
+            "txt_rosary_luminous_3_paragrafh_4",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 3,
+          "titleKey": "txt_rosary_luminous_4",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_luminous_4_paragrafh_1",
+            "txt_rosary_luminous_4_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        },
+        {
+          "index": 4,
+          "titleKey": "txt_rosary_luminous_5",
+          "paragraphKeys": [
+            "txt_rosary_reflection",
+            "txt_rosary_luminous_5_paragrafh_1",
+            "txt_rosary_luminous_5_paragrafh_2",
+            "txt_rosary_pause"
+          ]
+        }
+      ]
+    }
+  ]
+}

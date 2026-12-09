@@ -22,6 +22,14 @@ Dentro de las *oraciones especiales* se encuentran por ahora las oraciones corre
 
 Además se ha traducido esta *app* al inglés (por ahora), y se ha implementado la funcionalidad para poder escoger el idioma (español o inglés, por ahora).
 
+## Estructura del repositorio
+
+| Carpeta | Contenido |
+|---|---|
+| `android/` | App nativa Android (Java, Gradle). Abrir esta carpeta en Android Studio. |
+| `pwa/` | Versión web progresiva (PWA) para iPhone, Android y escritorio: https://nailuj1992.github.io/OracionesCatolicas/ |
+| `icons/`, `Varios/` | Recursos de diseño y documentos compartidos. |
+
 ## Planes a futuro
 
 En el futuro se tiene prevista la incorporación de un módulo dentro de las *oraciones especiales*, dedicado al **Via crucis**, así como un pequeño apartado dedicado al **Angelus**.
