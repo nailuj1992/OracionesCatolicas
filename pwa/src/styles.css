@@ -1,0 +1,639 @@
+/* Palette and sizes from android res/values/colors.xml + dimens.xml */
+:root {
+  --primary: #3f51b5;
+  --primary-dark: #2c3d8e;
+  --primary-light: #7986cb;
+  --secondary-pressed: #5c6bc0;
+  --accent: #d4a85a;
+  --accent-dark: #b68a3d;
+  --bg: #eceef7;
+  --surface: #ffffff;
+  --surface-dim: #f4f6fb;
+  --divider: #d7dae6;
+  --on-primary: #ffffff;
+  --text: #1e2138;
+  --text-muted: #5f6280;
+
+  --radius: 12px;
+  --card-radius: 14px;
+  --gap: 16px;
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --prayer-size: 1.125rem;
+
+  color-scheme: light;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  overscroll-behavior-y: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.icon {
+  display: inline-block;
+  flex: none;
+  background-color: currentColor;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+}
+
+/* ---------- Screen shell ---------- */
+
+.screen {
+  position: relative;
+  isolation: isolate;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+}
+
+.screen-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.screen-bg img {
+  width: min(100%, 520px);
+  height: auto;
+  max-height: 100dvh;
+  object-fit: contain;
+  opacity: 0.2; /* android:alpha="0.2" */
+}
+
+.screen-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px var(--gap) 12px;
+  background: linear-gradient(var(--bg) 75%, transparent);
+}
+
+.screen-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--accent-dark);
+}
+
+.screen-title {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.progress {
+  flex: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--primary);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+}
+
+.icon-btn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
+  cursor: pointer;
+}
+
+.screen-body {
+  flex: 1;
+  padding: 4px var(--gap) 24px;
+}
+
+.nav-bar {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  gap: 12px;
+  padding: 12px var(--gap) calc(12px + env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, var(--bg) 30%);
+}
+
+.nav-bar .btn {
+  flex: 1;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  padding: 6px 16px;
+  border: 0;
+  border-radius: var(--radius);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s, transform 0.1s;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.btn-primary:active {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  background: var(--primary-light);
+  color: var(--on-primary);
+}
+.btn-secondary:active {
+  background: var(--secondary-pressed);
+}
+
+.btn-text {
+  background: transparent;
+  color: var(--primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Cards & menus ---------- */
+
+.card {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.1);
+  text-align: start;
+}
+
+.card-list {
+  display: grid;
+  gap: 12px;
+}
+
+.menu-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.menu-card:active {
+  background: var(--surface-dim);
+}
+
+.menu-card-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.menu-card-text {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+}
+
+.card-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.card-subtitle {
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.welcome {
+  margin: 0 0 24px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.footer-action {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ---------- Prayer text ---------- */
+
+.prayer-text {
+  font-size: var(--prayer-size);
+  line-height: 1.6;
+}
+
+.prayer-text p {
+  margin: 0 0 1em;
+  white-space: pre-line;
+}
+
+.prayer-text-muted {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.amen {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.section + .section {
+  margin-top: 28px;
+}
+
+.section-title {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  color: var(--primary);
+}
+
+.reflection {
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.mystery-name {
+  margin: 0 0 16px;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.intention {
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  background: var(--surface);
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
+.bead-image {
+  display: block;
+  width: min(60%, 240px);
+  height: auto;
+  margin: 0 auto 16px;
+}
+
+.mystery-list {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: mystery;
+  display: grid;
+  gap: 10px;
+}
+
+.mystery-list li {
+  counter-increment: mystery;
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+  line-height: 1.4;
+}
+
+.mystery-list li::before {
+  content: counter(mystery);
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.schedule {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.joy {
+  padding: 20px;
+  font-size: var(--prayer-size);
+  line-height: 1.6;
+}
+
+.joy p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.joy-answer {
+  margin-top: 16px !important;
+  padding-top: 16px;
+  border-top: 1px solid var(--divider);
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ---------- Choices (rosary / novena home, settings) ---------- */
+
+.choice-list {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.choice-list legend {
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.choice input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+}
+
+.choice-selected {
+  border-color: var(--primary);
+}
+
+.choice-hint {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.choice-hint p {
+  margin: 0 0 4px;
+}
+
+/* ---------- Dialog & toast ---------- */
+
+.dialog {
+  border: 0;
+  border-radius: var(--card-radius);
+  padding: 20px;
+  max-width: min(90vw, 360px);
+  box-shadow: 0 10px 40px rgb(0 0 0 / 0.25);
+}
+
+.dialog::backdrop {
+  background: rgb(20 24 50 / 0.45);
+}
+
+.dialog p {
+  margin: 0 0 16px;
+  font-size: 1.05rem;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(96px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 10;
+  max-width: calc(100% - 32px);
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgb(30 33 56 / 0.92);
+  color: #fff;
+  font-size: 0.95rem;
+  text-align: center;
+  animation: toast-in 0.2s ease-out;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+}
+
+/* Screen enter animation (android anim/enter_activity) */
+.screen-body,
+.screen-header {
+  animation: screen-in 0.18s ease-out;
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Landscape: wider reading column, background art on the side */
+@media (orientation: landscape) and (min-width: 700px) {
+  .screen-bg {
+    justify-content: flex-end;
+    align-items: center;
+  }
+  .screen-bg img {
+    width: auto;
+    height: 100dvh;
+  }
+}
+
+/* ---------- PWA banners (install hint, update) ---------- */
+
+.banner-stack {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 20;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  padding: 0 12px;
+  pointer-events: none;
+}
+
+.banner {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(100%, 520px);
+  padding: 12px 8px 12px 12px;
+  border-radius: var(--card-radius);
+  background: var(--surface);
+  box-shadow: 0 6px 24px rgb(20 24 50 / 0.18);
+  animation: toast-in 0.25s ease-out;
+}
+
+.banner-icon {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.banner-text {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.banner-text strong {
+  color: var(--text);
+}
+
+.banner-action {
+  min-height: 40px;
+  padding: 4px 14px;
+}
+
+.banner-close {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ---------- Daily reminder (native app) ---------- */
+
+.reminder {
+  margin-top: 28px;
+}
+
+.reminder-time {
+  justify-content: space-between;
+}
+
+.reminder-time input {
+  width: auto;
+  height: auto;
+  padding: 6px 10px;
+  border: 1px solid var(--divider);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface-dim);
+}
+
+/* ---------- Staging build marker ---------- */
+
+.channel-badge {
+  position: fixed;
+  top: env(safe-area-inset-top);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  padding: 2px 10px;
+  border-radius: 0 0 8px 8px;
+  background: var(--accent);
+  color: var(--text);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  pointer-events: none;
+}
