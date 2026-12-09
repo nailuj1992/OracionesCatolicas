@@ -1,0 +1,128 @@
+name: PWA
+
+# GitHub Pages hosts one site per repository, and every deployment replaces all of it.
+# So each deployment publishes BOTH branches together:
+#
+#   master   ->  https://nailuj1992.github.io/OracionesCatolicas/
+#   staging  ->  https://nailuj1992.github.io/OracionesCatolicas/staging/
+#
+# One-time setup (done): Settings → Pages → Source: "GitHub Actions";
+# Settings → Environments → github-pages → Deployment branches: master, staging.
+
+on:
+  push:
+    branches: [master, staging]
+    paths:
+      - 'pwa/**'
+      - '.github/workflows/pwa.yml'
+  pull_request:
+    paths:
+      - 'pwa/**'
+      - '.github/workflows/pwa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # Type check, tests and build for the commit that triggered the run (pushes and pull requests).
+  check:
+    name: Test and build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pwa-check-${{ github.ref }}
+      cancel-in-progress: true
+    defaults:
+      run:
+        working-directory: pwa
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pwa/package-lock.json
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  # Builds master and staging from their latest commits and joins them into one site.
+  assemble:
+    name: Build site (master + staging)
+    needs: check
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out master
+        uses: actions/checkout@v7
+        with:
+          ref: master
+          path: master
+
+      - name: Check out staging
+        uses: actions/checkout@v7
+        with:
+          ref: staging
+          path: staging
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            master/pwa/package-lock.json
+            staging/pwa/package-lock.json
+
+      # A branch without pwa/ yet is skipped: the site is published without it.
+      - name: Build master (site root)
+        working-directory: master
+        run: |
+          if [ -f pwa/package.json ]; then
+            cd pwa && npm ci && npm run build
+          else
+            echo "::warning::master has no pwa/ yet; the site root will be empty."
+          fi
+
+      - name: Build staging (/staging/)
+        working-directory: staging
+        env:
+          VITE_CHANNEL: staging
+        run: |
+          if [ -f pwa/package.json ]; then
+            cd pwa && npm ci && npm run build
+          else
+            echo "::warning::staging has no pwa/ yet; /staging/ will not be published."
+          fi
+
+      - name: Join into one site
+        run: |
+          mkdir -p site
+          if [ -d master/pwa/dist ]; then cp -R master/pwa/dist/. site/; fi
+          if [ -d staging/pwa/dist ]; then mkdir -p site/staging && cp -R staging/pwa/dist/. site/staging/; fi
+          if [ -z "$(ls -A site)" ]; then echo "::error::Neither branch produced a build."; exit 1; fi
+          echo "Published files:" && find site -maxdepth 2 -name index.html
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: assemble
+    runs-on: ubuntu-latest
+    # Both branches deploy the same site: one deployment at a time, in order, never cancelled midway.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

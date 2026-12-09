@@ -1,0 +1,235 @@
+{
+  "simpleOrder": [
+    "our_father",
+    "hail_mary",
+    "glory_be",
+    "hail_holy_queen",
+    "st_michael",
+    "magnificat"
+  ],
+  "screens": {
+    "our_father": {
+      "layout": "simple_our_father_activity",
+      "sections": [
+        {
+          "titleKey": "title_our_father",
+          "lineKeys": [
+            "txt_our_father_1",
+            "txt_our_father_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "hail_mary": {
+      "layout": "simple_hail_mary_activity",
+      "sections": [
+        {
+          "titleKey": "title_hail_mary",
+          "lineKeys": [
+            "txt_hail_mary_1",
+            "txt_hail_mary_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "glory_be": {
+      "layout": "simple_glory_be_activity",
+      "sections": [
+        {
+          "titleKey": "title_glory_be",
+          "lineKeys": [
+            "txt_glory_be_1",
+            "txt_glory_be_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "hail_holy_queen": {
+      "layout": "simple_hail_holy_queen_activity",
+      "sections": [
+        {
+          "titleKey": "title_hail_holy_queen",
+          "lineKeys": [
+            "txt_hail_holy_queen_1",
+            "txt_hail_holy_queen_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "st_michael": {
+      "layout": "simple_st_michael_activity",
+      "sections": [
+        {
+          "titleKey": "title_st_michael_short",
+          "lineKeys": [
+            "txt_st_michael_1",
+            "txt_st_michael_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "magnificat": {
+      "layout": "simple_magnificat_activity",
+      "sections": [
+        {
+          "titleKey": "title_magnificat",
+          "lineKeys": [
+            "txt_magnificat_quote",
+            "txt_magnificat_1",
+            "txt_magnificat_2",
+            "txt_magnificat_3",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "rosary_begin": {
+      "layout": "rosary_begin_activity",
+      "sections": [
+        {
+          "titleKey": "title_sign_cross",
+          "lineKeys": [
+            "txt_sign_cross_1",
+            "txt_sign_cross_2",
+            "txt_amen"
+          ]
+        },
+        {
+          "titleKey": "title_rosary_offering",
+          "lineKeys": [
+            "txt_rosary_offering"
+          ]
+        }
+      ]
+    },
+    "apostles_creed": {
+      "layout": "rosary_apostles_creed_activity",
+      "sections": [
+        {
+          "titleKey": "title_apostles_creed",
+          "lineKeys": [
+            "txt_apostles_creed_1",
+            "txt_apostles_creed_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "fatima": {
+      "layout": "rosary_fatima_activity",
+      "sections": [
+        {
+          "titleKey": "title_fatima",
+          "lineKeys": [
+            "txt_fatima_1",
+            "txt_amen",
+            "txt_fatima_2",
+            "txt_fatima_3",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "rosary_end": {
+      "layout": "rosary_end_activity",
+      "sections": [
+        {
+          "titleKey": "title_sign_cross",
+          "lineKeys": [
+            "txt_sign_cross_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "ninth_begin": {
+      "layout": "ninth_begin_activity",
+      "sections": [
+        {
+          "titleKey": "title_sign_cross",
+          "lineKeys": [
+            "txt_sign_cross_1",
+            "txt_sign_cross_2",
+            "txt_amen"
+          ]
+        },
+        {
+          "titleKey": "title_ninth_offering",
+          "lineKeys": [
+            "txt_ninth_offering"
+          ]
+        }
+      ]
+    },
+    "ninth_initial_prayer": {
+      "layout": "ninth_initial_prayer_activity",
+      "sections": [
+        {
+          "titleKey": "title_ninth_initial_prayer",
+          "lineKeys": [
+            "txt_ninth_initial_prayer_1",
+            "txt_ninth_initial_prayer_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "ninth_virgin_mary_prayer": {
+      "layout": "ninth_virgin_mary_prayer_activity",
+      "sections": [
+        {
+          "titleKey": "title_ninth_virgin_mary_prayer",
+          "lineKeys": [
+            "txt_ninth_virgin_mary_prayer_1",
+            "txt_ninth_virgin_mary_prayer_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "ninth_saint_joseph_prayer": {
+      "layout": "ninth_saint_joseph_prayer_activity",
+      "sections": [
+        {
+          "titleKey": "title_ninth_saint_joseph_prayer",
+          "lineKeys": [
+            "txt_ninth_saint_joseph_prayer_1",
+            "txt_ninth_saint_joseph_prayer_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "ninth_child_jesus_prayer": {
+      "layout": "ninth_child_jesus_prayer_activity",
+      "sections": [
+        {
+          "titleKey": "title_ninth_child_jesus_prayer",
+          "lineKeys": [
+            "txt_ninth_child_jesus_prayer_1",
+            "txt_ninth_child_jesus_prayer_pause",
+            "txt_ninth_child_jesus_prayer_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    },
+    "ninth_end": {
+      "layout": "ninth_end_activity",
+      "sections": [
+        {
+          "titleKey": "title_sign_cross",
+          "lineKeys": [
+            "txt_sign_cross_2",
+            "txt_amen"
+          ]
+        }
+      ]
+    }
+  }
+}

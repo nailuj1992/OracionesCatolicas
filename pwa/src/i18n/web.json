@@ -1,0 +1,34 @@
+{
+  "en": {
+    "web_install_title": "Install the app",
+    "web_install_ios": "Tap the Share button, then “Add to Home Screen”, to pray offline anytime.",
+    "web_install_prompt": "Add it to your home screen to pray offline anytime.",
+    "web_install_button": "Install",
+    "web_update_ready": "A new version is available.",
+    "web_update_button": "Update",
+    "web_offline_ready": "Ready to use offline.",
+    "web_dismiss": "Close",
+    "web_reminder_title": "Daily reminder",
+    "web_reminder_enable": "Remind me to pray every day",
+    "web_reminder_time": "Time",
+    "web_reminder_body": "Take a moment to talk with God.",
+    "web_reminder_denied": "Notifications are turned off for this app. You can allow them in Settings.",
+    "web_privacy": "Privacy policy"
+  },
+  "es": {
+    "web_install_title": "Instala la app",
+    "web_install_ios": "Toca el botón Compartir y luego «Agregar a inicio» para rezar sin conexión cuando quieras.",
+    "web_install_prompt": "Agrégala a tu pantalla de inicio para rezar sin conexión cuando quieras.",
+    "web_install_button": "Instalar",
+    "web_update_ready": "Hay una nueva versión disponible.",
+    "web_update_button": "Actualizar",
+    "web_offline_ready": "Lista para usar sin conexión.",
+    "web_dismiss": "Cerrar",
+    "web_reminder_title": "Recordatorio diario",
+    "web_reminder_enable": "Recuérdame rezar todos los días",
+    "web_reminder_time": "Hora",
+    "web_reminder_body": "Toma un momento para hablar con Dios.",
+    "web_reminder_denied": "Las notificaciones están desactivadas para esta app. Puedes permitirlas en Ajustes.",
+    "web_privacy": "Política de privacidad"
+  }
+}
