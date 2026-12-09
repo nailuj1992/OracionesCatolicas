@@ -22,13 +22,28 @@ Dentro de las *oraciones especiales* se encuentran por ahora las oraciones corre
 
 Además se ha traducido esta *app* al inglés (por ahora), y se ha implementado la funcionalidad para poder escoger el idioma (español o inglés, por ahora).
 
+## Dónde usar la app
+
+| Plataforma | Enlace |
+|---|---|
+| Android (Google Play) | https://play.google.com/store/apps/details?id=com.prayers.app |
+| Web / iPhone (PWA) | https://nailuj1992.github.io/OracionesCatolicas/ |
+| Web, versión de pruebas (rama `staging`) | https://nailuj1992.github.io/OracionesCatolicas/staging/ |
+| iPhone (App Store) | Pendiente de publicar (ver [pwa/README.md](pwa/README.md#app-ios-fase-6--capacitor)) |
+
+En iPhone: abrir el enlace web en Safari → *Compartir* → *Añadir a pantalla de inicio*. Funciona sin conexión después de la primera visita.
+
+Política de privacidad: https://nailuj1992.github.io/OracionesCatolicas/privacy.html
+
 ## Estructura del repositorio
 
 | Carpeta | Contenido |
 |---|---|
 | `android/` | App nativa Android (Java, Gradle). Abrir esta carpeta en Android Studio. |
-| `pwa/` | Versión web progresiva (PWA) para iPhone, Android y escritorio: https://nailuj1992.github.io/OracionesCatolicas/ |
+| `pwa/` | Versión web (PWA) y app iOS (Capacitor). Ver [pwa/README.md](pwa/README.md). |
 | `icons/`, `Varios/` | Recursos de diseño y documentos compartidos. |
+
+Cada *push* a `master` o `staging` publica ambas versiones web en GitHub Pages (`.github/workflows/pwa.yml`). Instrucciones para agentes y colaboradores: [AGENTS.md](AGENTS.md).
 
 ## Planes a futuro
 
@@ -53,10 +68,6 @@ Cabe recalcar que la instalación y el posterior uso de esta app es 100% gratuit
   
   Mateo 6, 24-34
 ```
-
-## Enlace al proyecto
-
-El enlace al proyecto (que se encuentra desplegado en Google Play) es el siguiente: https://play.google.com/store/apps/details?id=com.prayers.app&hl=en&gl=US
 
 ## Conclusión
 
